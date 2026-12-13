@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071722"/><stop offset="1" stop-color="#123b49"/></linearGradient></defs>
+<rect width="200" height="160" rx="18" fill="url(#g)"/>
+<rect x="5" y="5" width="190" height="150" rx="15" fill="none" stroke="#67f542" stroke-width="3"/>
+<circle cx="100" cy="70" r="49" fill="#67f542" opacity=".17"/>
+<path d="M100 24 145 42v32c0 30-20 48-45 62-25-14-45-32-45-62V42z" fill="none" stroke="white" stroke-width="7"/><path d="m78 72 15 15 30-32" fill="none" stroke="white" stroke-width="7"/>
+<text x="100" y="139" fill="#67f542" font-family="Arial,sans-serif" font-size="15" font-weight="900" text-anchor="middle">TSM TOOL</text>
+</svg>

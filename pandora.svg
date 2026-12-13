@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071722"/><stop offset="1" stop-color="#123b49"/></linearGradient></defs>
+<rect width="200" height="160" rx="18" fill="url(#g)"/>
+<rect x="5" y="5" width="190" height="150" rx="15" fill="none" stroke="#ff7cba" stroke-width="3"/>
+<circle cx="100" cy="70" r="49" fill="#ff7cba" opacity=".17"/>
+<path d="m100 24 48 25v51l-48 26-48-26V49z" fill="none" stroke="white" stroke-width="7"/><path d="m52 49 48 26 48-26M100 75v51" fill="none" stroke="white" stroke-width="7"/>
+<text x="100" y="139" fill="#ff7cba" font-family="Arial,sans-serif" font-size="15" font-weight="900" text-anchor="middle">PANDORA BOX</text>
+</svg>

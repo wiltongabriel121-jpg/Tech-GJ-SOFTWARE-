@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071722"/><stop offset="1" stop-color="#123b49"/></linearGradient></defs>
+<rect width="200" height="160" rx="18" fill="url(#g)"/>
+<rect x="5" y="5" width="190" height="150" rx="15" fill="none" stroke="#ff755d" stroke-width="3"/>
+<circle cx="100" cy="70" r="49" fill="#ff755d" opacity=".17"/>
+<path d="M110 20 58 83h36l-5 43 53-68h-37z" fill="white"/>
+<text x="100" y="139" fill="#ff755d" font-family="Arial,sans-serif" font-size="15" font-weight="900" text-anchor="middle">EFT PRO</text>
+</svg>
